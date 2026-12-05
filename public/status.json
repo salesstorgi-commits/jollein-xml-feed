@@ -1,22 +1,22 @@
 {
   "source": "https://jollein.com",
-  "source_checked_at": "2026-12-04T06:20:40.323512+00:00",
-  "generated_at": "2026-12-04T06:20:41.245099+00:00",
+  "source_checked_at": "2026-12-05T14:36:45.020754+00:00",
+  "generated_at": "2026-12-05T14:36:46.581300+00:00",
   "product_count": 1577,
   "source_product_count": 791,
   "markup_percent": 20,
   "availability_counts": {
-    "Διαθέσιμο έως 30 εργάσιμες": 1300,
-    "Εξαντλημένο": 277
+    "Διαθέσιμο έως 30 εργάσιμες": 1298,
+    "Εξαντλημένο": 279
   },
   "failures": [],
   "change_summary": {
     "added": 0,
     "removed": 0,
-    "changed": 1003,
+    "changed": 792,
     "price": 0,
-    "stock": 1002,
+    "stock": 792,
     "availability": 6
   },
-  "xml_sha256": "3e525a15cc1c80b74abaec2d92bc1196e0e17ec91fb62423122e5826e64758d5"
+  "xml_sha256": "e9629f099860133fda15cc703750efc8ed9f20abf13687b584d0a1a31aa5d34f"
 }
