@@ -1,5 +1,19 @@
 [
   {
+    "id": "20261225T123034680385Z",
+    "generated_at": "2026-12-25T12:30:34.680385+00:00",
+    "source_checked_at": "2026-12-25T12:30:33.867621+00:00",
+    "summary": {
+      "added": 0,
+      "removed": 0,
+      "changed": 308,
+      "price": 0,
+      "stock": 304,
+      "availability": 2
+    },
+    "run_url": "https://github.com/salesstorgi-commits/jollein-xml-feed/actions/runs/51780788378"
+  },
+  {
     "id": "20261224T123923052602Z",
     "generated_at": "2026-12-24T12:39:23.052602+00:00",
     "source_checked_at": "2026-12-24T12:39:21.578937+00:00",
