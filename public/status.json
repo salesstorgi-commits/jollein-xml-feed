@@ -1,7 +1,7 @@
 {
   "source": "https://jollein.com",
-  "source_checked_at": "2026-12-26T12:00:38.719982+00:00",
-  "generated_at": "2026-12-26T12:00:39.683981+00:00",
+  "source_checked_at": "2026-12-27T12:08:46.644686+00:00",
+  "generated_at": "2026-12-27T12:08:48.135494+00:00",
   "product_count": 1485,
   "source_product_count": 762,
   "markup_percent": 20,
@@ -13,10 +13,10 @@
   "change_summary": {
     "added": 0,
     "removed": 0,
-    "changed": 308,
+    "changed": 387,
     "price": 0,
-    "stock": 308,
+    "stock": 387,
     "availability": 0
   },
-  "xml_sha256": "feaefa41c8afc3913ca1268d60c58a726c869984b438b76dbd7bbe7afb211389"
+  "xml_sha256": "5986897c9c4830234b9790018fa14836e6e654dfe9d6790f9a52d89b3ba43e6b"
 }

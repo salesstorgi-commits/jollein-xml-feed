@@ -1,0 +1,4665 @@
+{
+  "baseline": false,
+  "previous_count": 1485,
+  "current_count": 1485,
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "sku": "00100121",
+      "name": "Washcloth Muslin - Basic - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "841",
+          "after": "839"
+        }
+      ]
+    },
+    {
+      "sku": "002-001-66081",
+      "name": "Veil Vintage 155cm - Ruffle - Nougat / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "315",
+          "after": "311"
+        }
+      ]
+    },
+    {
+      "sku": "002-005-66080",
+      "name": "Canopy Vintage 245cm - Ivory / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "479",
+          "after": "477"
+        }
+      ]
+    },
+    {
+      "sku": "003-005-67092",
+      "name": "Duvet Cover Set - Miffy & Snuffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "100",
+          "after": "98"
+        }
+      ]
+    },
+    {
+      "sku": "003-005-68102",
+      "name": "Duvet Cover Set - Tiny Park",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "384",
+          "after": "383"
+        }
+      ]
+    },
+    {
+      "sku": "003-524-68159",
+      "name": "Duvet Cover Set - Pretty Picnic - Multicolor / 120x150cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "777",
+          "after": "775"
+        }
+      ]
+    },
+    {
+      "sku": "004-895-68119",
+      "name": "Playpen Bumper - Cloudy Rib - Oatmeal / 180x30cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "344",
+          "after": "342"
+        }
+      ]
+    },
+    {
+      "sku": "004-895-68213",
+      "name": "Playpen bumper - Sprinkle Knit - Sand / 180x30cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "346",
+          "after": "344"
+        }
+      ]
+    },
+    {
+      "sku": "008-511-00001",
+      "name": "Sheet - Uni - White / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "915",
+          "after": "913"
+        }
+      ]
+    },
+    {
+      "sku": "008-511-67031",
+      "name": "Sheet - Lace",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "204",
+          "after": "202"
+        }
+      ]
+    },
+    {
+      "sku": "008-511-67104",
+      "name": "Sheet - Lovely Birds - Multicolor / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "71",
+          "after": "70"
+        }
+      ]
+    },
+    {
+      "sku": "008-511-68161",
+      "name": "Sheet - Kangaroots - Multicolor / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "771",
+          "after": "768"
+        }
+      ]
+    },
+    {
+      "sku": "008-524-68076",
+      "name": "Sheet - Bloomy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "280",
+          "after": "278"
+        }
+      ]
+    },
+    {
+      "sku": "010-871-66060",
+      "name": "Playpen Storage Bag - Boucle - Naturel / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1755",
+          "after": "1753"
+        }
+      ]
+    },
+    {
+      "sku": "010-874-68212",
+      "name": "Playpen Storage Bag - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "896",
+          "after": "895"
+        }
+      ]
+    },
+    {
+      "sku": "013_0001",
+      "name": "Molton Waterproof - White / 50x90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "672",
+          "after": "671"
+        }
+      ]
+    },
+    {
+      "sku": "015-410-68199",
+      "name": "Sleeping bag Newborn 4-Seasons - Woolly",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "489",
+          "after": "483"
+        }
+      ]
+    },
+    {
+      "sku": "016-410-68204",
+      "name": "Sleeping bag with removable sleeves - Miffy Moments - Silk Rose / 60cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "203",
+          "after": "201"
+        }
+      ]
+    },
+    {
+      "sku": "016-410-68205",
+      "name": "Sleeping bag with removable sleeves - Miffy Moments - Cloudy Blue / 60cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "302",
+          "after": "298"
+        }
+      ]
+    },
+    {
+      "sku": "016-410-68212",
+      "name": "Sleeping bag with removable sleeves - Fluffy - Sand / 60cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "350",
+          "after": "344"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-66095",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Teddy Bear - Multicolor / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "526",
+          "after": "520"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-67037",
+      "name": "Sleeping bag with removable sleeves - Velvet - Wild Rose / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "468",
+          "after": "466"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-67039",
+      "name": "Sleeping bag with removable sleeves - Velvet - Nougat / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "720",
+          "after": "718"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-67107",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Rib - Wild Rose / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1370",
+          "after": "1364"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68105",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Leafy Dreams - Multicolor / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "121",
+          "after": "119"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68190",
+      "name": "Sleeping bag with removable sleeves round - Rib - Light Terra / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1410",
+          "after": "1408"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68196",
+      "name": "Sleeping bag with removable sleeves round - Jollies - Multicolor / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "888",
+          "after": "884"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68197",
+      "name": "Sleeping bag with removable sleeves - Over the Moon - Multicolor / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1708",
+          "after": "1699"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68198",
+      "name": "Sleeping bag with removable sleeves - Barn Buddies - Multicolor / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1290",
+          "after": "1282"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68199",
+      "name": "Sleeping bag with removable sleeves - Woolly - Multicolor / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1155",
+          "after": "1149"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68200",
+      "name": "Sleeping bag with removable sleeves - Soft Plumes - Multicolor / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1559",
+          "after": "1553"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68201",
+      "name": "Sleeping bag with removable sleeves - Velvet - Soft Matcha / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1736",
+          "after": "1734"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68203",
+      "name": "Sleeping bag with removable sleeves - Velvet - Silk Rose / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1475",
+          "after": "1473"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68204",
+      "name": "Sleeping bag with removable sleeves - Miffy Moments - Silk Rose / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "492",
+          "after": "489"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68205",
+      "name": "Sleeping bag with removable sleeves - Miffy Moments - Cloudy Blue / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "557",
+          "after": "555"
+        }
+      ]
+    },
+    {
+      "sku": "016-541-68212",
+      "name": "Sleeping bag with removable sleeves - Fluffy - Sand / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1393",
+          "after": "1391"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-67101",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Twinkling - Wild Rose / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "124",
+          "after": "123"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-67104",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Lovely Birds - Multicolor / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "333",
+          "after": "329"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-67105",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Rib - Sea Green / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1618",
+          "after": "1616"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-68075",
+      "name": "Baby Sleeping Bag with Removable Sleeves - On the Go - Multicolor / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1637",
+          "after": "1634"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-68196",
+      "name": "Sleeping bag with removable sleeves round - Jollies - Multicolor / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "389",
+          "after": "385"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-68199",
+      "name": "Sleeping bag with removable sleeves - Woolly - Multicolor / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "453",
+          "after": "449"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-68202",
+      "name": "Sleeping bag with removable sleeves - Velvet - Hazel / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "654",
+          "after": "652"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-68203",
+      "name": "Sleeping bag with removable sleeves - Velvet - Silk Rose / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "882",
+          "after": "880"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-68205",
+      "name": "Sleeping bag with removable sleeves - Miffy Moments - Cloudy Blue / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "454",
+          "after": "453"
+        }
+      ]
+    },
+    {
+      "sku": "016-542-68212",
+      "name": "Sleeping bag with removable sleeves - Fluffy - Sand / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "419",
+          "after": "414"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-66095",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Teddy Bear - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1983",
+          "after": "1981"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68075",
+      "name": "Baby Sleeping Bag with Removable Sleeves - On the Go - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1141",
+          "after": "1139"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68110",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Elephant Tales - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "255",
+          "after": "253"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68118",
+      "name": "Sleeping bag with removable sleeves round - Rib - Milky Coffee / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "567",
+          "after": "561"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68190",
+      "name": "Sleeping bag with removable sleeves round - Rib - Light Terra / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1059",
+          "after": "1057"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68196",
+      "name": "Sleeping bag with removable sleeves round - Jollies - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "355",
+          "after": "352"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68197",
+      "name": "Sleeping bag with removable sleeves - Over the Moon - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1319",
+          "after": "1317"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68200",
+      "name": "Sleeping bag with removable sleeves - Soft Plumes - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1341",
+          "after": "1337"
+        }
+      ]
+    },
+    {
+      "sku": "016-548-68205",
+      "name": "Sleeping bag with removable sleeves - Miffy Moments - Cloudy Blue / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "265",
+          "after": "263"
+        }
+      ]
+    },
+    {
+      "sku": "017-512-68119",
+      "name": "Playpen Mat - Cloudy Rib - Oatmeal / 75x95 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1081",
+          "after": "1079"
+        }
+      ]
+    },
+    {
+      "sku": "017-537-68212",
+      "name": "Playpen Mat Round - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "704",
+          "after": "702"
+        }
+      ]
+    },
+    {
+      "sku": "017-751-68119",
+      "name": "Playpen Mat - Cloudy Rib - Oatmeal / 100x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "162",
+          "after": "160"
+        }
+      ]
+    },
+    {
+      "sku": "019-533-00093",
+      "name": "Highchair Cushion for Growth Chair",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "205",
+          "after": "202"
+        }
+      ]
+    },
+    {
+      "sku": "019-533-68047",
+      "name": "Highchair Cushion for Growth Chair - Miffy and Friends",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1135",
+          "after": "1130"
+        }
+      ]
+    },
+    {
+      "sku": "019-533-68105",
+      "name": "Highchair Cushion for Growth Chair - Leafy Dreams",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "470",
+          "after": "466"
+        }
+      ]
+    },
+    {
+      "sku": "019-533-68119",
+      "name": "Highchair Cushion for Growth Chair - Cloudy Rib",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1043",
+          "after": "1041"
+        }
+      ]
+    },
+    {
+      "sku": "019-533-68191",
+      "name": "Highchair Cushion for Growth Chair",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "976",
+          "after": "974"
+        }
+      ]
+    },
+    {
+      "sku": "019-533-68200",
+      "name": "Highchair Cushion for Growth Chair - Soft Plumes",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "449",
+          "after": "445"
+        }
+      ]
+    },
+    {
+      "sku": "019-533-68219",
+      "name": "Highchair Cushion for Growth Chair - Curlé",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "715",
+          "after": "713"
+        }
+      ]
+    },
+    {
+      "sku": "021-001-68191",
+      "name": "Changing Pad - Sand / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "777",
+          "after": "775"
+        }
+      ]
+    },
+    {
+      "sku": "022-503-67090",
+      "name": "Changing Pad Cover Jersey - Jungle Jambo",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1435",
+          "after": "1431"
+        }
+      ]
+    },
+    {
+      "sku": "022-503-67094",
+      "name": "Changing Pad Cover Jersey - Happy Miffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1736",
+          "after": "1735"
+        }
+      ]
+    },
+    {
+      "sku": "022-503-67103",
+      "name": "Changing Pad Cover Jersey - Nostalgic Ride",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "560",
+          "after": "558"
+        }
+      ]
+    },
+    {
+      "sku": "022-503-68076",
+      "name": "Changing Pad Cover Jersey - Bloomy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1456",
+          "after": "1454"
+        }
+      ]
+    },
+    {
+      "sku": "022-503-68104",
+      "name": "Changing Pad Cover Jersey - Flower Fairies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "83",
+          "after": "80"
+        }
+      ]
+    },
+    {
+      "sku": "022-503-68105",
+      "name": "Changing Pad Cover Jersey - Leafy Dreams",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1484",
+          "after": "1482"
+        }
+      ]
+    },
+    {
+      "sku": "022-503-68196",
+      "name": "Changing Pad Cover Jersey - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1069",
+          "after": "1067"
+        }
+      ]
+    },
+    {
+      "sku": "025-800-00103",
+      "name": "Footmuff buggy/stroller - Puffed - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "25",
+          "after": "24"
+        }
+      ]
+    },
+    {
+      "sku": "025-800-67084",
+      "name": "Footmuff buggy/stroller - Puffed - Black / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1460",
+          "after": "1458"
+        }
+      ]
+    },
+    {
+      "sku": "025-800-68122",
+      "name": "Footmuff buggy/stroller - Embossed - Sand / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2603",
+          "after": "2601"
+        }
+      ]
+    },
+    {
+      "sku": "025-800-68123",
+      "name": "Footmuff buggy/stroller - Embossed - Milky Coffee / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "938",
+          "after": "937"
+        }
+      ]
+    },
+    {
+      "sku": "025-800-68220",
+      "name": "Footmuff buggy/stroller - Embossed - Nearly Black / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2227",
+          "after": "2224"
+        }
+      ]
+    },
+    {
+      "sku": "025-800-68222",
+      "name": "Footmuff buggy/stroller - Puffed - Bronze / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "654",
+          "after": "646"
+        }
+      ]
+    },
+    {
+      "sku": "025-811-68212",
+      "name": "Footmuff group 0+ 3/5 points - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2373",
+          "after": "2371"
+        }
+      ]
+    },
+    {
+      "sku": "025-811-68219",
+      "name": "Footmuff group 0+ 3/5 points - Curlé",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1683",
+          "after": "1681"
+        }
+      ]
+    },
+    {
+      "sku": "025-811-68221",
+      "name": "Footmuff group 0+ 3/5 points - Puffed - Light Terra / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1417",
+          "after": "1416"
+        }
+      ]
+    },
+    {
+      "sku": "025-811-68221-SHOPIFY-47022284570822",
+      "name": "Footmuff group 0+ 3/5 points - Puffed - Light Terra / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1418",
+          "after": "1417"
+        }
+      ]
+    },
+    {
+      "sku": "025-811-68222",
+      "name": "Footmuff group 0+ 3/5 points - Puffed - Bronze / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2660",
+          "after": "2658"
+        }
+      ]
+    },
+    {
+      "sku": "025-811-68222-SHOPIFY-47022284603590",
+      "name": "Footmuff group 0+ 3/5 points - Puffed - Bronze / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2662",
+          "after": "2661"
+        }
+      ]
+    },
+    {
+      "sku": "027-001-68171",
+      "name": "Diaper Bag - Mini Teddy Bear",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "29",
+          "after": "25"
+        }
+      ]
+    },
+    {
+      "sku": "027-818-68024",
+      "name": "Diaper Bag - Puffed Moos - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "113",
+          "after": "111"
+        }
+      ]
+    },
+    {
+      "sku": "027-818-68242",
+      "name": "Diaper Bag - Teddy Lou",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "194",
+          "after": "190"
+        }
+      ]
+    },
+    {
+      "sku": "027-819-68242",
+      "name": "Diaper Bag Backpack - Teddy Lou",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "253",
+          "after": "249"
+        }
+      ]
+    },
+    {
+      "sku": "027-819-68243",
+      "name": "Diaper Bag Backpack - Quilted Quinn",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "735",
+          "after": "734"
+        }
+      ]
+    },
+    {
+      "sku": "028-543-68083",
+      "name": "Kids Chair Beanbag - Corduroy - Wild Rose / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "428",
+          "after": "426"
+        }
+      ]
+    },
+    {
+      "sku": "029-007-67104",
+      "name": "Bib Silicone - Lovely Birds - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1372",
+          "after": "1371"
+        }
+      ]
+    },
+    {
+      "sku": "029-541-67112",
+      "name": "Bib Bandana - Velvet Rib - 2 Pack - Sea Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1913",
+          "after": "1911"
+        }
+      ]
+    },
+    {
+      "sku": "029-566-67114",
+      "name": "Bib Terry - 3 Pack - Wild Rose / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "420",
+          "after": "419"
+        }
+      ]
+    },
+    {
+      "sku": "029-566-68104",
+      "name": "Bib Jersey Waterproof - Flower Fairies - 5 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1818",
+          "after": "1817"
+        }
+      ]
+    },
+    {
+      "sku": "029-566-68154",
+      "name": "Bib Jersey Waterproof - Animal Friends - 5 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1241",
+          "after": "1235"
+        }
+      ]
+    },
+    {
+      "sku": "029-566-68199",
+      "name": "Bib Jersey Waterproof - Woolly - 5 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "645",
+          "after": "643"
+        }
+      ]
+    },
+    {
+      "sku": "029-566-68200",
+      "name": "Bib Jersey Waterproof - Soft Plumes - 5 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "678",
+          "after": "677"
+        }
+      ]
+    },
+    {
+      "sku": "029-566-68227",
+      "name": "Bib Terry - 3 Pack - Sand / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "57",
+          "after": "55"
+        }
+      ]
+    },
+    {
+      "sku": "029-864-66095",
+      "name": "Bib Waterproof - Teddy Bear - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1637",
+          "after": "1635"
+        }
+      ]
+    },
+    {
+      "sku": "029-864-68196",
+      "name": "Bib Jersey Waterproof - Jollies - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "502",
+          "after": "498"
+        }
+      ]
+    },
+    {
+      "sku": "029-864-68200",
+      "name": "Bib Waterproof - Soft Plumes - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "558",
+          "after": "557"
+        }
+      ]
+    },
+    {
+      "sku": "029-867-00093",
+      "name": "Bib Bandana - 2 Pack - Nougat / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "765",
+          "after": "764"
+        }
+      ]
+    },
+    {
+      "sku": "029-867-00103",
+      "name": "Bib Bandana - 2 Pack - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1133",
+          "after": "1132"
+        }
+      ]
+    },
+    {
+      "sku": "029-867-67099",
+      "name": "Bib Bandana - 2 Pack - Wild Rose / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "89",
+          "after": "88"
+        }
+      ]
+    },
+    {
+      "sku": "029-867-68105",
+      "name": "Bib Bandana - Leafy Dreams - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "212",
+          "after": "209"
+        }
+      ]
+    },
+    {
+      "sku": "029-867-68196",
+      "name": "Bib Bandana - Jollies - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "486",
+          "after": "484"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-66095",
+      "name": "Bib Waterproof with Sleeves - Teddy Bear",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "4909",
+          "after": "4903"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-67090",
+      "name": "Bib Waterproof with Sleeves - Jungle Jambo",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "4840",
+          "after": "4838"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-68047",
+      "name": "Bib Waterproof with Sleeves - Miffy and Friends",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1059",
+          "after": "1056"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-68102",
+      "name": "Bib Waterproof with Sleeves - Tiny Park",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2019",
+          "after": "2018"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-68104",
+      "name": "Bib Waterproof with Sleeves - Flower Fairies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1752",
+          "after": "1750"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-68110",
+      "name": "Bib Waterproof with Sleeves - Elephant Tales",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "6312",
+          "after": "6310"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-68198",
+      "name": "Bib Waterproof with Sleeves - Barn Buddies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3333",
+          "after": "3332"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-68199",
+      "name": "Bib Waterproof with Sleeves - Woolly",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1924",
+          "after": "1922"
+        }
+      ]
+    },
+    {
+      "sku": "029-869-68200",
+      "name": "Bib Waterproof with Sleeves - Soft Plumes",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2144",
+          "after": "2140"
+        }
+      ]
+    },
+    {
+      "sku": "031-562-00093",
+      "name": "Pacifier Cloth Terry - Leaf - Nougat / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "669",
+          "after": "667"
+        }
+      ]
+    },
+    {
+      "sku": "031-562-68043",
+      "name": "Pacifier Cloth Terry - Leaf - Sea Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "73",
+          "after": "71"
+        }
+      ]
+    },
+    {
+      "sku": "031-594-67005",
+      "name": "Pacifier Cloth - Teddy Bear - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "206",
+          "after": "204"
+        }
+      ]
+    },
+    {
+      "sku": "031-594-68180",
+      "name": "Pacifier Cloth - Pretty Picnic",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1484",
+          "after": "1482"
+        }
+      ]
+    },
+    {
+      "sku": "031-594-68236",
+      "name": "Pacifier Cloth - Jollies - Bunny Luz / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2224",
+          "after": "2218"
+        }
+      ]
+    },
+    {
+      "sku": "031-594-68236-SHOPIFY-45622286745798",
+      "name": "Pacifier Cloth - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2224",
+          "after": "2218"
+        }
+      ]
+    },
+    {
+      "sku": "031-594-68237",
+      "name": "Pacifier Cloth - Sheep Sonny",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "848",
+          "after": "846"
+        }
+      ]
+    },
+    {
+      "sku": "031-594-68241",
+      "name": "Pacifier Cloth - Jollies - Alpaca Paco / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1542",
+          "after": "1541"
+        }
+      ]
+    },
+    {
+      "sku": "031-594-68241-SHOPIFY-45622281076934",
+      "name": "Pacifier Cloth - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1542",
+          "after": "1540"
+        }
+      ]
+    },
+    {
+      "sku": "032-566-66019",
+      "name": "Wrap Blanket - Bunny - Nougat / 100x105 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1864",
+          "after": "1860"
+        }
+      ]
+    },
+    {
+      "sku": "032-566-67063",
+      "name": "Wrap Blanket - Bear Boucle - Oatmeal / 100x105 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "456",
+          "after": "454"
+        }
+      ]
+    },
+    {
+      "sku": "032-566-68240",
+      "name": "Wrap Blanket Sherpa - Merino Wool - Natural / 80x80 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "33",
+          "after": "31"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-67007",
+      "name": "Stuffed Animal - Teddy Bear - Naturel / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1101",
+          "after": "1095"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-67073",
+      "name": "Stuffed Animal Doll - Fairy Livia / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3891",
+          "after": "3888"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-67076",
+      "name": "Stuffed Animal Doll - Bee Lily / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "46",
+          "after": "44"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-67100",
+      "name": "Stuffed Animal - Roarsome",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "448",
+          "after": "446"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-68070",
+      "name": "Stuffed Animal Doll - Superhero Dave / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "6298",
+          "after": "6297"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-68071",
+      "name": "Stuffed Animal Doll - Doll Daisy / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "4678",
+          "after": "4677"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-68148",
+      "name": "Stuffed Animal Doll - Knight Duke / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2031",
+          "after": "2030"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-68235",
+      "name": "Stuffed Animal - Jollies - Hippo Happy / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "845",
+          "after": "843"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-68237",
+      "name": "Stuffed Animal - Sheep Sonny",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1332",
+          "after": "1330"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-68242",
+      "name": "Stuffed Animal - Jollies - Elephant Suki / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1157",
+          "after": "1156"
+        }
+      ]
+    },
+    {
+      "sku": "037-001-68243",
+      "name": "Stuffed Animal - Jollies - Bear Brave / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1649",
+          "after": "1648"
+        }
+      ]
+    },
+    {
+      "sku": "037-100-68237",
+      "name": "Stuffed Animal with Light and Sound - Sheep Sonny / Normal",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "759",
+          "after": "758"
+        }
+      ]
+    },
+    {
+      "sku": "039-001-67005",
+      "name": "Rattle - Teddy Bear - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "257",
+          "after": "246"
+        }
+      ]
+    },
+    {
+      "sku": "039-001-67104",
+      "name": "Wooden Rain Rattle - Lovely Birds",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2521",
+          "after": "2509"
+        }
+      ]
+    },
+    {
+      "sku": "039-001-68099",
+      "name": "Wooden Rain Rattle - On The Go",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "4260",
+          "after": "4250"
+        }
+      ]
+    },
+    {
+      "sku": "039-001-68160",
+      "name": "Rattle - Kangaroots",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "292",
+          "after": "291"
+        }
+      ]
+    },
+    {
+      "sku": "039-001-68238",
+      "name": "Rattle - Peacock Pavie",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1069",
+          "after": "1063"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-65226",
+      "name": "Musical Hanger - Lama",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "638",
+          "after": "633"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-66046",
+      "name": "Musical Hanger - Moon",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "667",
+          "after": "666"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-67005",
+      "name": "Musical Hanger - Teddy Bear - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1513",
+          "after": "1503"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-67077",
+      "name": "Musical Hanger - Animals - Fox / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "443",
+          "after": "440"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-67078",
+      "name": "Musical Hanger - Animals - Bear / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "674",
+          "after": "673"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68062",
+      "name": "Musical Hanger - Teddy Bear - Olive Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "402",
+          "after": "400"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68063",
+      "name": "Musical Hanger - Teddy Bear - Wild Rose / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2900",
+          "after": "2896"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68087",
+      "name": "Musical Hanger - Star - Sea Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1403",
+          "after": "1402"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68096",
+      "name": "Musical Hanger - Star - Ivory / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1434",
+          "after": "1430"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68110",
+      "name": "Musical Hanger - Elephant Tales",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2716",
+          "after": "2714"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68235",
+      "name": "Musical Hanger - Jollies - Hippo Happy / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "356",
+          "after": "355"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68236",
+      "name": "Musical Hanger - Jollies - Bunny Luz / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "982",
+          "after": "981"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68237",
+      "name": "Musical Hanger - Sheep Sonny",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2113",
+          "after": "2112"
+        }
+      ]
+    },
+    {
+      "sku": "043-001-68238",
+      "name": "Musical Hanger - Peacock Pavie",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1148",
+          "after": "1147"
+        }
+      ]
+    },
+    {
+      "sku": "044-559-68160",
+      "name": "Growth Chart - Kangaroots",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "646",
+          "after": "645"
+        }
+      ]
+    },
+    {
+      "sku": "044-559-68196",
+      "name": "Growth Chart - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "753",
+          "after": "750"
+        }
+      ]
+    },
+    {
+      "sku": "044-559-68200",
+      "name": "Growth Chart - Soft Plumes",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "881",
+          "after": "880"
+        }
+      ]
+    },
+    {
+      "sku": "047-547-67020",
+      "name": "Wrapper 0-3 months - Ajour - Biscuit / 0-3 Months",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3121",
+          "after": "3119"
+        }
+      ]
+    },
+    {
+      "sku": "047-547-67070",
+      "name": "Wrapper 0-3 months - Ajour - Sand / 0-3 Months",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "194",
+          "after": "191"
+        }
+      ]
+    },
+    {
+      "sku": "047-547-68105",
+      "name": "Baby Sleeping Bag Wrapper - 0-3 Months - Leafy Dreams",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1425",
+          "after": "1423"
+        }
+      ]
+    },
+    {
+      "sku": "047-596-68076",
+      "name": "Sleeping Bag Newborn Cocoon - 0-3 Months - Bloomy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1106",
+          "after": "1105"
+        }
+      ]
+    },
+    {
+      "sku": "048-510-68154",
+      "name": "Baby Sleeping Bag - Jersey - Animal Friends - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "195",
+          "after": "192"
+        }
+      ]
+    },
+    {
+      "sku": "048-516-67108",
+      "name": "Baby Sleeping Bag - Jersey - Miffy Jacquard Terry - Wild Rose / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "438",
+          "after": "436"
+        }
+      ]
+    },
+    {
+      "sku": "048-529-68075",
+      "name": "Baby Sleeping Bag - Jersey - On The Go - Multicolor / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "682",
+          "after": "680"
+        }
+      ]
+    },
+    {
+      "sku": "048-529-68110",
+      "name": "Baby Sleeping Bag - Jersey - Elephant Tales - Multicolor / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "228",
+          "after": "226"
+        }
+      ]
+    },
+    {
+      "sku": "048-529-68159",
+      "name": "Baby Sleeping Bag - Jersey - Pretty Picnic - Multicolor / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "246",
+          "after": "244"
+        }
+      ]
+    },
+    {
+      "sku": "053-577-68021",
+      "name": "Pouch - Twill",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "363",
+          "after": "360"
+        }
+      ]
+    },
+    {
+      "sku": "053-577-68118",
+      "name": "Pouch - Cloudy Rib - Milky Coffee / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1488",
+          "after": "1486"
+        }
+      ]
+    },
+    {
+      "sku": "057-591-68050",
+      "name": "Backpack - Check Boucle",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "722",
+          "after": "721"
+        }
+      ]
+    },
+    {
+      "sku": "057-591-68139",
+      "name": "Backpack - Diego Dog/Charlie Cat - Dog / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "673",
+          "after": "668"
+        }
+      ]
+    },
+    {
+      "sku": "057-591-68140",
+      "name": "Backpack - Diego Dog/Charlie Cat - Cat / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1417",
+          "after": "1415"
+        }
+      ]
+    },
+    {
+      "sku": "057-591-68235",
+      "name": "Backpack - Peacock Pavie - Hippo Happy / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "250",
+          "after": "246"
+        }
+      ]
+    },
+    {
+      "sku": "057-591-68236",
+      "name": "Backpack - Peacock Pavie - Bunny Luz / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "639",
+          "after": "636"
+        }
+      ]
+    },
+    {
+      "sku": "057-591-68238",
+      "name": "Backpack - Peacock Pavie - Peacock Pavie / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "952",
+          "after": "951"
+        }
+      ]
+    },
+    {
+      "sku": "059-595-68196",
+      "name": "Toys Suitcase - Jollies - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "659",
+          "after": "657"
+        }
+      ]
+    },
+    {
+      "sku": "059-595-68198",
+      "name": "Toys Suitcase - Barn Buddies - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "872",
+          "after": "870"
+        }
+      ]
+    },
+    {
+      "sku": "060-808-68043",
+      "name": "Bathrobe - Sea Green / 1-2 Years",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "392",
+          "after": "391"
+        }
+      ]
+    },
+    {
+      "sku": "060-808-68114",
+      "name": "Bathrobe - Milky Coffee / 1-2 Years",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "110",
+          "after": "109"
+        }
+      ]
+    },
+    {
+      "sku": "060-808-68169",
+      "name": "Baby Bathrobe - Jacquard - Biscuit / 1-2 Years",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "585",
+          "after": "581"
+        }
+      ]
+    },
+    {
+      "sku": "060-808-68191",
+      "name": "Bathrobe - Sand / 1-2 Years",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "279",
+          "after": "278"
+        }
+      ]
+    },
+    {
+      "sku": "060-808-68204",
+      "name": "Baby Bathrobe - Miffy - Silk Rose / 1-2 Years",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "263",
+          "after": "260"
+        }
+      ]
+    },
+    {
+      "sku": "060-809-68114",
+      "name": "Bathrobe - Milky Coffee / 3-4 Years",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "274",
+          "after": "272"
+        }
+      ]
+    },
+    {
+      "sku": "062-410-68043",
+      "name": "Newborn Sleeping Bag - Muslin - Sea Green / 60cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "501",
+          "after": "499"
+        }
+      ]
+    },
+    {
+      "sku": "064-516-67020",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Round - Ajour - Biscuit / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "198",
+          "after": "196"
+        }
+      ]
+    },
+    {
+      "sku": "064-529-68077",
+      "name": "Baby Sleeping Bag with Removable Sleeves - Round - Ajour - Sea Green / 110cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "977",
+          "after": "975"
+        }
+      ]
+    },
+    {
+      "sku": "065-541-68106",
+      "name": "Baby Sleeping Bag Sleeveless - Velvet - Milky Coffee / 90cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "653",
+          "after": "650"
+        }
+      ]
+    },
+    {
+      "sku": "065-548-68196",
+      "name": "Sleeping bag winter sleeveless padded - Jollies - Multicolor / 70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "681",
+          "after": "679"
+        }
+      ]
+    },
+    {
+      "sku": "068-001-68102",
+      "name": "Activity Triangle - Tiny Park",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2620",
+          "after": "2619"
+        }
+      ]
+    },
+    {
+      "sku": "068-001-68104",
+      "name": "Activity Triangle - Flower Fairies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "738",
+          "after": "737"
+        }
+      ]
+    },
+    {
+      "sku": "068-001-68196",
+      "name": "Activity Triangle - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "905",
+          "after": "902"
+        }
+      ]
+    },
+    {
+      "sku": "068-001-68199",
+      "name": "Activity Triangle - Woolly",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1262",
+          "after": "1259"
+        }
+      ]
+    },
+    {
+      "sku": "069-001-68102",
+      "name": "Hide and Seek Activity Toy Set - Tiny Park",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2148",
+          "after": "2146"
+        }
+      ]
+    },
+    {
+      "sku": "070-577-68212",
+      "name": "Pouch - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1776",
+          "after": "1774"
+        }
+      ]
+    },
+    {
+      "sku": "071-001-68149",
+      "name": "Wrist Rattle - Tiny Park",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2694",
+          "after": "2690"
+        }
+      ]
+    },
+    {
+      "sku": "071-001-68235",
+      "name": "Wrist Rattle - Jollies - Hippo Happy / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "824",
+          "after": "816"
+        }
+      ]
+    },
+    {
+      "sku": "072-001-68110",
+      "name": "Playpen Activity Book - Animal Friends/Elephant Tales - Ivory / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "552",
+          "after": "551"
+        }
+      ]
+    },
+    {
+      "sku": "072-001-68154",
+      "name": "Playpen Activity Book - Animal Friends/Elephant Tales - Oatmeal / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3056",
+          "after": "3055"
+        }
+      ]
+    },
+    {
+      "sku": "091-001-68043",
+      "name": "Wet Wipes Cover - Muslin - Sea Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1158",
+          "after": "1157"
+        }
+      ]
+    },
+    {
+      "sku": "091-001-68212",
+      "name": "Wet Wipes Cover - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "128",
+          "after": "126"
+        }
+      ]
+    },
+    {
+      "sku": "091-001-68219",
+      "name": "Wet Wipes Cover - Curlé",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1045",
+          "after": "1041"
+        }
+      ]
+    },
+    {
+      "sku": "092-001-68165",
+      "name": "Changing Mat With Storage Pockets - Mini Teddy Bear",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2788",
+          "after": "2787"
+        }
+      ]
+    },
+    {
+      "sku": "096-001-68118",
+      "name": "Changing Mat With Storage Pockets - Cloudy Rib - Milky Coffee / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2451",
+          "after": "2447"
+        }
+      ]
+    },
+    {
+      "sku": "096-001-68212",
+      "name": "Changing Mat - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "784",
+          "after": "783"
+        }
+      ]
+    },
+    {
+      "sku": "096-001-68219",
+      "name": "Changing Mat - Curlé",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1658",
+          "after": "1657"
+        }
+      ]
+    },
+    {
+      "sku": "096-001-68233",
+      "name": "Changing Mat - Miffy Moments",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1145",
+          "after": "1141"
+        }
+      ]
+    },
+    {
+      "sku": "101-001-67008",
+      "name": "Teething Ring Rubber - Teddy Bear",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "893",
+          "after": "891"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-66019",
+      "name": "Teething Ring - Bunny",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "313",
+          "after": "311"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-66095",
+      "name": "Teething Ring Silicone - Teddy Bear",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "479",
+          "after": "478"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-67076",
+      "name": "Teething Ring - Bear - Giraffe / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "574",
+          "after": "572"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-67104",
+      "name": "Silicone Teething Ring Keychain - Lovely Birds",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "689",
+          "after": "686"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-68182",
+      "name": "Teething Ring - Sun",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2958",
+          "after": "2957"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-68236",
+      "name": "Teething Ring - Jollies - Bunny Luz / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "745",
+          "after": "741"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-68241",
+      "name": "Teething Ring - Jollies - Alpaca Paco / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "963",
+          "after": "962"
+        }
+      ]
+    },
+    {
+      "sku": "101-007-68242",
+      "name": "Teething Ring - Jollies - Elephant Suki / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "581",
+          "after": "579"
+        }
+      ]
+    },
+    {
+      "sku": "104-001-68196",
+      "name": "Wooden Shape Sorter - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1427",
+          "after": "1425"
+        }
+      ]
+    },
+    {
+      "sku": "105-001-67090",
+      "name": "Wooden Shape Puzzle - Jungle Jambo",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "336",
+          "after": "334"
+        }
+      ]
+    },
+    {
+      "sku": "105-001-68049",
+      "name": "Wooden Puzzle - Jungle Jambo - Nougat / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "105",
+          "after": "104"
+        }
+      ]
+    },
+    {
+      "sku": "107-001-00096",
+      "name": "Babygym Wood",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1685",
+          "after": "1680"
+        }
+      ]
+    },
+    {
+      "sku": "108-001-66046",
+      "name": "Babygym Toys - Moon",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1205",
+          "after": "1203"
+        }
+      ]
+    },
+    {
+      "sku": "108-001-67083",
+      "name": "Babygym Toys - Animals",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1190",
+          "after": "1188"
+        }
+      ]
+    },
+    {
+      "sku": "108-001-68196",
+      "name": "Babygym Toys - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1007",
+          "after": "1005"
+        }
+      ]
+    },
+    {
+      "sku": "108-001-68237",
+      "name": "Babygym Wood - Twist & Go",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2183",
+          "after": "2180"
+        }
+      ]
+    },
+    {
+      "sku": "117-001-67090",
+      "name": "Wooden Toy Train - Jungle Jambo",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3056",
+          "after": "3052"
+        }
+      ]
+    },
+    {
+      "sku": "117-001-68196",
+      "name": "Wooden Toy Train - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1972",
+          "after": "1969"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68029",
+      "name": "Activity Cube - Deepsea",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "742",
+          "after": "741"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68075",
+      "name": "Activity Cube - On The Go",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1913",
+          "after": "1912"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68094",
+      "name": "Activity Cube - Lovely Birds",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1893",
+          "after": "1892"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68102",
+      "name": "Activity Cube - Tiny Park",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2648",
+          "after": "2647"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68104",
+      "name": "Activity Cube - Flower Fairies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1701",
+          "after": "1700"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68154",
+      "name": "Activity Cube - Animal Friends",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3208",
+          "after": "3205"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68160",
+      "name": "Activity Cube - Kangaroots",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1743",
+          "after": "1742"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68196",
+      "name": "Activity Cube - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "714",
+          "after": "712"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68198",
+      "name": "Activity Cube - Barn Buddies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "827",
+          "after": "826"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68199",
+      "name": "Activity Cube - Woolly",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "898",
+          "after": "892"
+        }
+      ]
+    },
+    {
+      "sku": "119-001-68200",
+      "name": "Activity Cube - Soft Plumes",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "218",
+          "after": "216"
+        }
+      ]
+    },
+    {
+      "sku": "120-001-68103",
+      "name": "Wooden Rocking Ring Stacker - Jungle Jambo",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2112",
+          "after": "2108"
+        }
+      ]
+    },
+    {
+      "sku": "122-001-68199",
+      "name": "Activity Spiral - Woolly",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "300",
+          "after": "299"
+        }
+      ]
+    },
+    {
+      "sku": "221-001-68095",
+      "name": "Soft Activity Book - Lovely Birds",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1189",
+          "after": "1188"
+        }
+      ]
+    },
+    {
+      "sku": "221-001-68104",
+      "name": "Soft Activity Book - Flower Fairies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1021",
+          "after": "1020"
+        }
+      ]
+    },
+    {
+      "sku": "221-001-68196",
+      "name": "Soft Activity Book - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "995",
+          "after": "988"
+        }
+      ]
+    },
+    {
+      "sku": "221-001-68198",
+      "name": "Soft Activity Book - Barn Buddies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "966",
+          "after": "962"
+        }
+      ]
+    },
+    {
+      "sku": "221-001-68199",
+      "name": "Soft Activity Book - Woolly",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2351",
+          "after": "2349"
+        }
+      ]
+    },
+    {
+      "sku": "221-001-68200",
+      "name": "Soft Activity Book - Soft Plumes",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1062",
+          "after": "1061"
+        }
+      ]
+    },
+    {
+      "sku": "2511-501-68013",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Wild Rose & Ivory / 40/50x80/90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "32",
+          "after": "26"
+        }
+      ]
+    },
+    {
+      "sku": "2511-501-68115",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Milky Coffee & Ivory / 40/50x80/90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2021",
+          "after": "2019"
+        }
+      ]
+    },
+    {
+      "sku": "2511-501-68155",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Oatmeal & Sand / 40/50x80/90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "4038",
+          "after": "4034"
+        }
+      ]
+    },
+    {
+      "sku": "2511-501-68164",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Blush & Wild Rose / 40/50x80/90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1104",
+          "after": "1102"
+        }
+      ]
+    },
+    {
+      "sku": "2511-507-68013",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Wild Rose & Ivory / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "530",
+          "after": "526"
+        }
+      ]
+    },
+    {
+      "sku": "2511-507-68115",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Milky Coffee & Ivory / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "606",
+          "after": "605"
+        }
+      ]
+    },
+    {
+      "sku": "2511-507-68116",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Sea Green & Ivory / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "604",
+          "after": "603"
+        }
+      ]
+    },
+    {
+      "sku": "2511-507-68155",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Oatmeal & Sand / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "888",
+          "after": "884"
+        }
+      ]
+    },
+    {
+      "sku": "2511-565-68013",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Wild Rose & Ivory / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "804",
+          "after": "797"
+        }
+      ]
+    },
+    {
+      "sku": "2511-565-68115",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Milky Coffee & Ivory / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "161",
+          "after": "152"
+        }
+      ]
+    },
+    {
+      "sku": "2511-565-68155",
+      "name": "Fitted Sheet - Jersey - 2 Pack - Oatmeal & Sand / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "902",
+          "after": "898"
+        }
+      ]
+    },
+    {
+      "sku": "2512-501-00001",
+      "name": "Molton - 2 Pack - White / 40/50x80/90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "636",
+          "after": "630"
+        }
+      ]
+    },
+    {
+      "sku": "2512-507-00001",
+      "name": "Molton - 2 Pack - White / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2166",
+          "after": "2165"
+        }
+      ]
+    },
+    {
+      "sku": "2550-503-00155",
+      "name": "Changing Pad Cover Terry - 2 Pack - Caramel & Biscuit / 50_70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "6231",
+          "after": "6229"
+        }
+      ]
+    },
+    {
+      "sku": "2550-503-68079",
+      "name": "Changing Pad Cover Terry - 2 Pack - Sea Green & Biscuit / 50_70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "160",
+          "after": "158"
+        }
+      ]
+    },
+    {
+      "sku": "2550-503-68210",
+      "name": "Changing Pad Cover Terry - 2 Pack - Hazel & Oatmeal / 50_70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "821",
+          "after": "819"
+        }
+      ]
+    },
+    {
+      "sku": "2550-503-68211",
+      "name": "Changing Pad Cover Terry - 2 Pack - Light Terra & Oatmeal / 50_70cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "256",
+          "after": "254"
+        }
+      ]
+    },
+    {
+      "sku": "336-597-68237",
+      "name": "Washcloth Terry - Animals - Sheep Sonny / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "700",
+          "after": "698"
+        }
+      ]
+    },
+    {
+      "sku": "510-565-00001",
+      "name": "Fitted Sheet - Cotton - White / 70x140 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "828",
+          "after": "826"
+        }
+      ]
+    },
+    {
+      "sku": "511-501-67057",
+      "name": "Fitted Sheet - Jersey - Olive Green / 40/50x80/90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "548",
+          "after": "546"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-00001",
+      "name": "Fitted Sheet - Jersey - White / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3396",
+          "after": "3388"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-66041",
+      "name": "Fitted Sheet - Jersey - Ivory / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1232",
+          "after": "1230"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-66095",
+      "name": "Fitted Sheet - Jersey - Teddy Bear - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2958",
+          "after": "2954"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-67069",
+      "name": "Fitted Sheet - Jersey - Wild Rose / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "928",
+          "after": "927"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68075",
+      "name": "Fitted Sheet - Jersey - On The Go - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1174",
+          "after": "1169"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68102",
+      "name": "Fitted Sheet - Jersey - Tiny Park - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "224",
+          "after": "218"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68104",
+      "name": "Fitted Sheet - Jersey - Flower Fairies - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2596",
+          "after": "2594"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68105",
+      "name": "Fitted Sheet - Jersey - Leafy Dreams - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1606",
+          "after": "1605"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68114",
+      "name": "Fitted Sheet - Jersey - Milky Coffee / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "548",
+          "after": "544"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68154",
+      "name": "Fitted Sheet - Jersey - Animal Friends - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1314",
+          "after": "1312"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68197",
+      "name": "Fitted Sheet Jersey - Over the Moon - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1420",
+          "after": "1418"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68198",
+      "name": "Fitted Sheet Jersey - Barn Buddies - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "500",
+          "after": "498"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68199",
+      "name": "Fitted Sheet Jersey - Woolly - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1421",
+          "after": "1419"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68200",
+      "name": "Fitted Sheet Jersey - Soft Plumes - Multicolor / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1291",
+          "after": "1290"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68207",
+      "name": "Fitted Sheet - Jersey - Soft Matcha / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "616",
+          "after": "615"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68208",
+      "name": "Fitted Sheet - Jersey - Hazel / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "575",
+          "after": "574"
+        }
+      ]
+    },
+    {
+      "sku": "511-507-68209",
+      "name": "Fitted Sheet - Jersey - Silk Rose / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "737",
+          "after": "735"
+        }
+      ]
+    },
+    {
+      "sku": "511-565-68104",
+      "name": "Fitted Sheet - Jersey - Flower Fairies - Multicolor / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "910",
+          "after": "908"
+        }
+      ]
+    },
+    {
+      "sku": "511-565-68110",
+      "name": "Fitted Sheet - Jersey - Elephant Tales - Multicolor / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1346",
+          "after": "1344"
+        }
+      ]
+    },
+    {
+      "sku": "511-565-68154",
+      "name": "Fitted Sheet - Jersey - Animal Friends - Multicolor / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1200",
+          "after": "1198"
+        }
+      ]
+    },
+    {
+      "sku": "511-565-68171",
+      "name": "Fitted Sheet Jersey - Mini Teddy Bear - Multicolor / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "21",
+          "after": "19"
+        }
+      ]
+    },
+    {
+      "sku": "511-565-68198",
+      "name": "Fitted Sheet Jersey - Barn Buddies - Multicolor / 70/75x140/150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "445",
+          "after": "443"
+        }
+      ]
+    },
+    {
+      "sku": "511-847-67069",
+      "name": "Fitted Sheet Playpen - Jersey - Wild Rose / 75x95 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1778",
+          "after": "1776"
+        }
+      ]
+    },
+    {
+      "sku": "512-501-00001",
+      "name": "Molton - White / 40/50x80/90 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "4049",
+          "after": "4045"
+        }
+      ]
+    },
+    {
+      "sku": "512-507-00001",
+      "name": "Molton - White / 60x120 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1575",
+          "after": "1573"
+        }
+      ]
+    },
+    {
+      "sku": "512-565-00001",
+      "name": "Molton - White / 70x140 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "915",
+          "after": "899"
+        }
+      ]
+    },
+    {
+      "sku": "513-511-68075",
+      "name": "Blanket - Jersey - On The Go",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "947",
+          "after": "945"
+        }
+      ]
+    },
+    {
+      "sku": "513-511-68160",
+      "name": "Blanket - Jersey - Kangaroots",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "881",
+          "after": "879"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-65219",
+      "name": "Blanket - Basic Knit - Forest Green / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "753",
+          "after": "725"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-65360",
+      "name": "Blanket - Basic Knit - Nougat / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "5438",
+          "after": "5435"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-67031",
+      "name": "Blanket - Basic Knit - Ivory / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1420",
+          "after": "1417"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-67067",
+      "name": "Blanket - Basic Knit - Wild Rose / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2293",
+          "after": "2263"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-67088",
+      "name": "Blanket - Miffy - Nougat / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "663",
+          "after": "661"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-68090",
+      "name": "Blanket - Muslin Fringe Stripe - GOTS - Biscuit / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "440",
+          "after": "439"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-68124",
+      "name": "Blanket - Box Knit - GOTS - Warm Sand / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "127",
+          "after": "123"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-68213",
+      "name": "Blanket - Sprinkle Knit - Sand / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "721",
+          "after": "719"
+        }
+      ]
+    },
+    {
+      "sku": "516-511-68231",
+      "name": "Blanket - Basic Knit - Hazel / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "459",
+          "after": "457"
+        }
+      ]
+    },
+    {
+      "sku": "516-522-68130",
+      "name": "Blanket - Reversible - Basic - Sherpa - Jersey - Warm Sand / 100x150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "183",
+          "after": "181"
+        }
+      ]
+    },
+    {
+      "sku": "517-511-65219",
+      "name": "Blanket - Basic Knit/Fleece - Forest Green / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "185",
+          "after": "179"
+        }
+      ]
+    },
+    {
+      "sku": "517-511-65360",
+      "name": "Blanket - Basic Knit/Fleece - Nougat / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2069",
+          "after": "2064"
+        }
+      ]
+    },
+    {
+      "sku": "517-511-67054",
+      "name": "Blanket - Basic Knit/Fleece - Olive Green / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "391",
+          "after": "387"
+        }
+      ]
+    },
+    {
+      "sku": "517-511-67068",
+      "name": "Blanket - Basic Knit/Fleece - Wild Rose / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1022",
+          "after": "1018"
+        }
+      ]
+    },
+    {
+      "sku": "517-511-68245",
+      "name": "Blanket - Mini Teddy Bear Little Waffle/Fluffy - Multicolor / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "379",
+          "after": "370"
+        }
+      ]
+    },
+    {
+      "sku": "517-522-68033",
+      "name": "Blanket - Cosy Knit - Velvet - Ivory / 100x150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "151",
+          "after": "150"
+        }
+      ]
+    },
+    {
+      "sku": "517-522-68214",
+      "name": "Blanket - Sprinkle Knit/Fluffy - Sand / 100x150 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "306",
+          "after": "304"
+        }
+      ]
+    },
+    {
+      "sku": "521-511-68170",
+      "name": "Blanket Muslin - Jacquard - Vanilla / 75x100 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "683",
+          "after": "681"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-00093",
+      "name": "Bath Poncho Terry - Nougat / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "519",
+          "after": "518"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-00095",
+      "name": "Bath Poncho Terry - Ash Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "267",
+          "after": "265"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-00103",
+      "name": "Bath Poncho Terry - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "415",
+          "after": "412"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-66041",
+      "name": "Bath Poncho Terry - Ivory / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "266",
+          "after": "264"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-67113",
+      "name": "Bath Poncho Terry - Wild Rose / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "755",
+          "after": "753"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-68043",
+      "name": "Bath Poncho Terry - Sea Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "491",
+          "after": "489"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-68114",
+      "name": "Bath Poncho Terry - Milky Coffee / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "473",
+          "after": "469"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-68139",
+      "name": "Bath poncho Terry - Diego Dog/Charlie Cat - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "452",
+          "after": "451"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-68174",
+      "name": "Bath poncho Terry - Miffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "905",
+          "after": "904"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-68207",
+      "name": "Bath Poncho Terry - Soft Matcha / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "176",
+          "after": "174"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-68235",
+      "name": "Bath Poncho - Terry - Hippo Happy / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "400",
+          "after": "399"
+        }
+      ]
+    },
+    {
+      "sku": "533-550-68238",
+      "name": "Bath Poncho - Terry - Peacock Pavie / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "570",
+          "after": "568"
+        }
+      ]
+    },
+    {
+      "sku": "534-098-68235",
+      "name": "Bath Cape Terry - Animals - Hippo Happy / 70x130cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "555",
+          "after": "554"
+        }
+      ]
+    },
+    {
+      "sku": "534-098-68238",
+      "name": "Bath Cape Terry - Animals - Peacock Pavie / 70x130cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "797",
+          "after": "796"
+        }
+      ]
+    },
+    {
+      "sku": "534-514-68134",
+      "name": "Bath Cape Terry - Animals - Cat Charlie / 75x75 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1140",
+          "after": "1137"
+        }
+      ]
+    },
+    {
+      "sku": "534-514-68169",
+      "name": "Bathcape Terry 75x75cm - Jacquard - Biscuit / 75x75 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "333",
+          "after": "332"
+        }
+      ]
+    },
+    {
+      "sku": "534-514-68174",
+      "name": "Bath Cape Terry - Miffy - Warm Sand / 75x75 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "439",
+          "after": "437"
+        }
+      ]
+    },
+    {
+      "sku": "534-514-68204",
+      "name": "Bath Cape Terry - Miffy - Silk Rose / 75x75 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "253",
+          "after": "252"
+        }
+      ]
+    },
+    {
+      "sku": "534-514-68205",
+      "name": "Bath Cape Terry - Miffy - Cloudy Blue / 75x75 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "24",
+          "after": "23"
+        }
+      ]
+    },
+    {
+      "sku": "534-514-68237",
+      "name": "Bath Cape Terry - Animals - Sheep Sonny / 75x75 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "295",
+          "after": "292"
+        }
+      ]
+    },
+    {
+      "sku": "534-836-66095",
+      "name": "Bathcape - Teddy Bear - GOTS",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "185",
+          "after": "179"
+        }
+      ]
+    },
+    {
+      "sku": "535-851-66095",
+      "name": "Cloth Muslin 70x70cm - Teddy Bear - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1795",
+          "after": "1782"
+        }
+      ]
+    },
+    {
+      "sku": "535-851-67100",
+      "name": "Cloth Muslin 70x70cm - Roarsome - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1020",
+          "after": "1017"
+        }
+      ]
+    },
+    {
+      "sku": "535-851-68076",
+      "name": "Cloth Muslin 70x70cm - Small - Bloomy - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1061",
+          "after": "1060"
+        }
+      ]
+    },
+    {
+      "sku": "535-851-68154",
+      "name": "Cloth Muslin 70x70cm - Animal Friends - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1508",
+          "after": "1506"
+        }
+      ]
+    },
+    {
+      "sku": "535-851-68156",
+      "name": "Swaddle Muslin 70x70cm - Miffy Family Farm - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2374",
+          "after": "2373"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-00105",
+      "name": "Swaddle Muslin 115x115cm - Basic - 2 Pack - Biscuit / 115x115 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "254",
+          "after": "253"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-66095",
+      "name": "Swaddle Muslin 115x115cm - Teddy Bear - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3380",
+          "after": "3373"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-67090",
+      "name": "Swaddle Muslin 115x115cm - Jungle Jambo - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1073",
+          "after": "1071"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68076",
+      "name": "Swaddle Muslin 115x115cm - Large 115x115cm - Bloomy - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "909",
+          "after": "906"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68102",
+      "name": "Swaddle Muslin 115x115cm - Tiny Park - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "771",
+          "after": "765"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68104",
+      "name": "Swaddle Muslin 115x115cm - Flower Fairies - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1165",
+          "after": "1161"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68110",
+      "name": "Swaddle Muslin 115x115cm - Elephant Tales - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "531",
+          "after": "525"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68154",
+      "name": "Swaddle Muslin 115x115cm - Animal Friends - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "829",
+          "after": "827"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68159",
+      "name": "Swaddle Muslin 115x115cm - Pretty Picnic - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2153",
+          "after": "2147"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68198",
+      "name": "Swaddle Muslin 115x115cm - Barn Buddies - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1052",
+          "after": "1051"
+        }
+      ]
+    },
+    {
+      "sku": "535-852-68199",
+      "name": "Swaddle Muslin 115x115cm - Woolly - 2 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1162",
+          "after": "1160"
+        }
+      ]
+    },
+    {
+      "sku": "536-848-66095",
+      "name": "Washcloth Muslin - Teddy Bear - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "5485",
+          "after": "5481"
+        }
+      ]
+    },
+    {
+      "sku": "536-848-68154",
+      "name": "Washcloth Muslin - Animal Friends - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2352",
+          "after": "2350"
+        }
+      ]
+    },
+    {
+      "sku": "536-848-68196",
+      "name": "Washcloth Muslin 15x20cm - Jollies - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "307",
+          "after": "305"
+        }
+      ]
+    },
+    {
+      "sku": "537-848-66095",
+      "name": "Mouth Cloth Muslin 31x31cm - Teddy Bear - 3 Pack",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "3577",
+          "after": "3574"
+        }
+      ]
+    },
+    {
+      "sku": "580-001-68032",
+      "name": "Changing Table Basket - Cosy Knit",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "799",
+          "after": "797"
+        }
+      ]
+    },
+    {
+      "sku": "580-001-68039",
+      "name": "Changing Table Basket - Check Knit - Biscuit / 14x18 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "115",
+          "after": "113"
+        }
+      ]
+    },
+    {
+      "sku": "580-001-68118",
+      "name": "Changing Table Basket - Cloudy Rib - Milky Coffee / 14x18 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1242",
+          "after": "1240"
+        }
+      ]
+    },
+    {
+      "sku": "580-001-68119",
+      "name": "Changing Table Basket - Cloudy Rib - Oatmeal / 14x18 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1137",
+          "after": "1135"
+        }
+      ]
+    },
+    {
+      "sku": "580-001-68212",
+      "name": "Storage Basket - Fluffy - Sand / 14x18 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1704",
+          "after": "1702"
+        }
+      ]
+    },
+    {
+      "sku": "580-001-68213",
+      "name": "Changing Table Basket - Sprinkle Knit - Sand / 14x18 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "928",
+          "after": "924"
+        }
+      ]
+    },
+    {
+      "sku": "580-010-68118",
+      "name": "Changing Table Basket - Cloudy Rib - Milky Coffee / 30x35 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2547",
+          "after": "2545"
+        }
+      ]
+    },
+    {
+      "sku": "580-010-68119",
+      "name": "Changing Table Basket - Cloudy Rib - Oatmeal / 30x35 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1137",
+          "after": "1133"
+        }
+      ]
+    },
+    {
+      "sku": "580-010-68212",
+      "name": "Storage Basket - Fluffy - Sand / 30x35 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1022",
+          "after": "1018"
+        }
+      ]
+    },
+    {
+      "sku": "580-010-68229",
+      "name": "Storage Basket - Miffy Jacquard Teddy - Sand / 30x35 cm",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "897",
+          "after": "896"
+        }
+      ]
+    },
+    {
+      "sku": "705-007-68187",
+      "name": "Kids Dinnerset 4-pieces - Natural / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "391",
+          "after": "390"
+        }
+      ]
+    },
+    {
+      "sku": "710-001-68185",
+      "name": "Spoon Silicone - 2 Pack - Blush / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "50",
+          "after": "48"
+        }
+      ]
+    },
+    {
+      "sku": "710-001-68187",
+      "name": "Spoon Silicone - 2 Pack - Natural / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "275",
+          "after": "273"
+        }
+      ]
+    },
+    {
+      "sku": "713-604-68196",
+      "name": "Wooden Activity Cube - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "816",
+          "after": "815"
+        }
+      ]
+    },
+    {
+      "sku": "716-606-68212",
+      "name": "Book Cover - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1349",
+          "after": "1347"
+        }
+      ]
+    },
+    {
+      "sku": "717-600-67035",
+      "name": "Ballon - Party Collection - Biscuit / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1692",
+          "after": "1689"
+        }
+      ]
+    },
+    {
+      "sku": "717-600-67099",
+      "name": "Ballon - Party Collection - Wild Rose / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "907",
+          "after": "906"
+        }
+      ]
+    },
+    {
+      "sku": "718-601-67099",
+      "name": "Birthday Crown - Muslin - Wild Rose / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "526",
+          "after": "525"
+        }
+      ]
+    },
+    {
+      "sku": "718-601-68192",
+      "name": "Birthday Crown - Teddy Bear",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1070",
+          "after": "1069"
+        }
+      ]
+    },
+    {
+      "sku": "720-014-00092",
+      "name": "Silicone Pacifier Case Ø7cm - Caramel / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "138",
+          "after": "137"
+        }
+      ]
+    },
+    {
+      "sku": "720-014-67058",
+      "name": "Silicone Pacifier Case Ø7cm - Olive Green / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "1485",
+          "after": "1482"
+        }
+      ]
+    },
+    {
+      "sku": "720-014-68191",
+      "name": "Silicone Pacifier Case Ø7cm - Sand / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "392",
+          "after": "382"
+        }
+      ]
+    },
+    {
+      "sku": "755-874-68119",
+      "name": "Playpen Storage Bag Organizer - Cloudy Rib - Oatmeal / One Size",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2808",
+          "after": "2806"
+        }
+      ]
+    },
+    {
+      "sku": "755-874-68212",
+      "name": "Playpen Storage Bag Organizer - Fluffy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "971",
+          "after": "969"
+        }
+      ]
+    },
+    {
+      "sku": "756-001-68160",
+      "name": "Miracle Bath Book Kangaroots",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "906",
+          "after": "904"
+        }
+      ]
+    },
+    {
+      "sku": "757-001-68160",
+      "name": "Bath Memory - Kangaroots",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "2662",
+          "after": "2660"
+        }
+      ]
+    },
+    {
+      "sku": "758-001-68160",
+      "name": "Bath Puzzle - Kangaroots",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "4759",
+          "after": "4757"
+        }
+      ]
+    },
+    {
+      "sku": "763-097-68219",
+      "name": "Cosy Poncho - Teddy Fleece",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "183",
+          "after": "182"
+        }
+      ]
+    },
+    {
+      "sku": "763-097-68230",
+      "name": "Cosy Poncho - Miffy Jacquard Teddy",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "382",
+          "after": "381"
+        }
+      ]
+    },
+    {
+      "sku": "764-001-68247",
+      "name": "Stuffed Activity Animal - Donkey Dinky",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "871",
+          "after": "864"
+        }
+      ]
+    },
+    {
+      "sku": "767-001-68196",
+      "name": "Wooden Train Set - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "989",
+          "after": "985"
+        }
+      ]
+    },
+    {
+      "sku": "768-001-68196",
+      "name": "Activity Playmat - Jollies",
+      "fields": [
+        {
+          "field": "stock",
+          "label": "Απόθεμα Jollein",
+          "before": "95",
+          "after": "87"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "changed": 387,
+    "price": 0,
+    "stock": 387,
+    "availability": 0
+  },
+  "source_checked_at": "2026-12-27T12:08:46.644686+00:00",
+  "generated_at": "2026-12-27T12:08:48.135494+00:00",
+  "run_url": "https://github.com/salesstorgi-commits/jollein-xml-feed/actions/runs/52101952335",
+  "reason": "refresh"
+}
